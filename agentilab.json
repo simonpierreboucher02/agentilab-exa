@@ -1,0 +1,46 @@
+{
+  "id": "exa",
+  "name": "Exa",
+  "description": "Neural (embeddings-based) web search, content retrieval, find-similar, and answer API built for AI applications. Search by meaning, not just keywords.",
+  "website": "https://exa.ai",
+  "docsUrl": "https://docs.exa.ai",
+  "categories": [
+    "Web Search",
+    "Embeddings",
+    "Data Extraction"
+  ],
+  "tags": [
+    "search",
+    "neural-search",
+    "embeddings",
+    "rag",
+    "citations",
+    "agents",
+    "find-similar"
+  ],
+  "auth": "x-api-key header (Bearer also accepted)",
+  "pricing": "Usage-based (costDollars reported per request)",
+  "docs": {
+    "api": true,
+    "mcp": true,
+    "skill": true
+  },
+  "mcpTools": [
+    "exa_search",
+    "exa_get_contents",
+    "exa_find_similar",
+    "exa_answer"
+  ],
+  "envVars": [
+    "EXA_API_KEY"
+  ],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-search-endpoint.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/exa",
+  "logo": "/logos/providers/exa.png"
+}
